@@ -7,9 +7,9 @@ employee. Tell it about your business and it works shifts on your marketing:
 research, plans, posts and fixes to your site. Every piece comes back to you with
 what it proposes and why, and nothing is posted, sent or spent until you approve it.
 
-**[Get started](https://hirezero.app/account/?intent=start)** · [Watch the demo](https://youtu.be/D6nLXgSkcuQ)
-· [How it works](#how-working-with-chip-goes) · [Agent Index](https://aiworthusing.com/agent-index/hirezero-marketing)
-· [Website](https://hirezero.app) · [Self-host](docs/INSTALL.md#self-host-with-docker) · [Development](#development)
+**[Self-hosting guide](docs/INSTALL.md#self-host-with-docker)** · [Watch the demo](https://youtu.be/D6nLXgSkcuQ)
+· [How it works](#how-working-with-chip-goes)
+· [Website](https://hirezero.app) · [Development](#development)
 
 <a href="docs/media/hirezero/hirezero-promo.mp4"><img src="docs/media/hirezero/promo-preview.webp" width="100%" alt="HireZero promo highlights: the logo reveal, Chip working its shift, a week of posts approved in one tap, and 'So you can get back to building.'"></a>
 
@@ -19,43 +19,13 @@ what it proposes and why, and nothing is posted, sent or spent until you approve
 its screens, using sample workspace content. How it was made:
 [docs/demo/promo](docs/demo/promo/README.md).*
 
+Looking for the workspace with Developer, Marketing, Support and CEO employees? Open [HireZero](https://github.com/raydeStar/HireZero). This repository is Chip, the Marketing Lead.
+
 ## Get started
 
-HireZero is hosted: Chip works on Plow, so there's nothing to install, and your
-computer can be off while it works. You can run it entirely by text, or from the
-web cockpit, or both. They're the same employee and the same work.
+The original Plow signup and hosted workspace connection have retired. The [HireZero status page](https://hirezero.app/account/?intent=start) describes the change.
 
-### By text
-
-1. Open **[HireZero on the Agent Index](https://aiworthusing.com/agent-index/hirezero-marketing)**
-   on your phone and tap **Text this agent**. Plow sets up your own Chip on its own
-   number, and it texts you back.
-2. **Say hi.** Chip asks what you sell, who buys it, the facts it may state, where
-   you want to show up and what you want from marketing. Your answers become your
-   brief.
-3. **Ask for something**, for example "Write three Instagram posts for our fall
-   menu." Chip asks for anything the posts need, or reply **go** and it drafts with
-   blanks like `[price]` for what you haven't told it. It never fills in a product
-   fact you didn't give.
-4. **Chip texts you the drafts** when they're ready. Reply with changes, or approve,
-   schedule, post, start a shift or set your working hours by text. Every change
-   asks for your "yes" first, and nothing is posted without it.
-
-### In the browser
-
-1. Go to **[hirezero.app](https://hirezero.app)** and choose **Get started**.
-2. **New?** Choose **Request a workspace**. During early access each one is set up
-   with you; no card needed. **Have one?** Sign in with your phone number and the
-   code it texts you. **Invited?** Open the link your teammate sent.
-3. **Answer three questions** (what you sell, who it's for, what you want right now),
-   or paste your website, and **start your first shift**.
-
-The full walkthrough, including connecting your channels and site, is in
-[Get started with HireZero](docs/INSTALL.md).
-
-HireZero is **verified on the [Agent Index](https://aiworthusing.com/agent-index/hirezero-marketing)**,
-with one-click setup. How working by text was built and measured:
-[Working by text](docs/TEXT_WORKFLOW_20260929.md).
+To explore Chip, [watch the recorded demo](https://youtu.be/D6nLXgSkcuQ) or read the [Docker setup guide](docs/INSTALL.md#self-host-with-docker). The self-hosted integration requires a working Plow account and phone activation. The [text workflow notes](docs/TEXT_WORKFLOW_20260929.md) document the earlier hosted experience.
 
 ![HireZero cockpit with Chip's conversation and one prepared recommendation](docs/media/hirezero/cockpit-desktop.png)
 
@@ -128,9 +98,9 @@ the employee's own review, not a fact check: check the sources it cites.
 | OpenClaw employee | The marketing persona and its model-backed work, inside the Plow package |
 | Marketing ledger and documents | Assignments, drafts, evidence and decisions |
 | Plow | Runs the employee: identity, messaging and the model route |
-| hirezero.app | Phone sign-in, workspaces and teammate invitations |
+| Original hosted site | Previously handled phone sign-in, workspaces and teammate invitations |
 
-Hosted, Plow runs all of this and hirezero.app signs you in. Self-hosted, the same
+The original hosted service used Plow and hirezero.app for sign-in. In a self-hosted installation, the
 package runs in Docker on your computer, which must stay on; see
 [Self-host with Docker](docs/INSTALL.md#self-host-with-docker).
 
