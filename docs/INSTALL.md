@@ -4,65 +4,13 @@ HireZero gives you **Chip**, a marketing employee that researches, plans and dra
 your marketing, then brings each piece to you to approve. Nothing is posted, sent or
 spent without you.
 
-Most people use it **hosted**: Chip works on Plow, and you open your workspace from
-[hirezero.app](https://hirezero.app). There is nothing to install, and your computer
-can be off while it works. If you'd rather run everything yourself, see
-[Self-host with Docker](#self-host-with-docker).
+The [signup page](https://hirezero.app/account/?intent=start) says the original hosted signup and workspace connection have retired. For this version of Chip, start with [the Docker prerequisites](#before-you-start). The installation still needs Plow access for employee activation. The [recorded demo](https://youtu.be/D6nLXgSkcuQ) shows the workflow without setup.
 
-- [Start by text](#start-by-text)
-- [Start in your browser](#start-in-your-browser)
+- [Self-host with Docker](#self-host-with-docker)
 - [Onboard your business](#onboard-your-business)
 - [Review what it brings you](#review-what-it-brings-you)
 - [Connect your channels and site](#connect-your-channels-and-site)
-- [Self-host with Docker](#self-host-with-docker)
 - [Troubleshooting](#troubleshooting)
-
-## Start by text
-
-1. Open **[HireZero on the Agent Index](https://aiworthusing.com/agent-index/hirezero-marketing)**
-   on your phone and tap **Text this agent**. That sends Plow "Set this up for me";
-   Plow sets up your own Chip on its own number, and Chip texts you back.
-2. Say hi. Chip asks what you sell, who buys it, the facts it may state, where you
-   want to show up and what you want from marketing, and saves your answers as
-   your brief.
-3. Ask for work in your own words. Chip asks for missing facts, or reply **go** and
-   it drafts with named blanks such as `[price]`. It texts you the drafts when
-   they're ready.
-4. Reply with changes, or approve, schedule, post, start a shift or set working
-   hours by text. Each change asks for your "yes" first. For a channel that isn't
-   connected, Chip texts you the post at the time you picked, so you can put it up
-   yourself. For X, Bluesky, Threads, LinkedIn or Mastodon, or an email bound for
-   Gmail, reply "post" and the draft's number, then say yes: Chip texts you a link
-   that opens the app with it filled in, so you only tap Post (or Send). LinkedIn
-   and Gmail can open without the words, so they come in a second text to copy.
-   Mastodon opens on your own server, once Chip knows it (a connected account, or
-   your profile link). On X a reply opens under the post it answers; a reply
-   elsewhere is posted from that post, with its text in the cockpit. Facebook and
-   Instagram have no such link.
-
-The web cockpit shows the same employee and work. Ask Chip for its address, or
-sign in at hirezero.app.
-
-## Start in your browser
-
-1. Go to **[hirezero.app](https://hirezero.app)** and choose **Get started**.
-2. **New here?** Choose **Request a workspace**. During early access each workspace
-   is set up with you by hand; you'll hear back when yours is ready. No card needed.
-3. **Already have a workspace?** Choose **Sign in to my workspace**, enter your phone
-   number and the code it texts you, then **Open your workspace**.
-4. **Invited by a teammate?** Open the private link they sent and sign in with the
-   phone number they invited. You join their workspace with the campaigns they
-   shared; approvals stay with the owner.
-
-| Way in | Status |
-|---|---|
-| Hosted workspace from hirezero.app | Available; setup is assisted during early access |
-| Joining a teammate's workspace | Available by invitation |
-| One-click from the [Agent Index](https://aiworthusing.com/agent-index/hirezero-marketing) | Available and verified: tap **Text this agent** |
-| Self-host with Docker | Available; [steps below](#self-host-with-docker) |
-
-Model usage runs through Plow; HireZero is free for a limited time. Plow/provider
-quotas apply, and no unlimited allowance is promised.
 
 ## Onboard your business
 
